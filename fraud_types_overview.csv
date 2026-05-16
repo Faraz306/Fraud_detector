@@ -1,0 +1,12 @@
+Fraud_Type,What_It_Looks_Like,Severity_Level
+Phishing,"Urgent emails pretending to be brands like Netflix or Amazon asking to update payment details or click account verification links.",High
+Identity Theft,"Unexpected bills, collection calls, or messages pretending to be a family member who lost their phone asking for urgent cash.",Critical
+Credit Card Fraud,Small 'test' transactions or large unauthorized purchases on your bank statement.,High
+Advance Fee / Lottery Scam,"Promises of millions of dollars, free iPhones, or sweepstakes prizes if you provide bank routing details or pay a processing fee.",Medium
+Investment Fraud (Ponzi),"Guaranteed high returns or 500% gains with zero risk; pressure to invest quickly or buy fake cryptocurrency.",Critical
+Tech Support Scam,Pop-ups or emails claiming 'Virus Detected' or 'Trojan Infected' with a phone number to call for immediate security help.,High
+Account Takeover (ATO),Sudden password change alerts or 'New Login' notifications from unknown locations.,Critical
+Sexuality / Blackmailing,"Direct threats to expose private photos or videos unless a specific amount of money is paid immediately.",High
+Smishing,Urgent text messages claiming a package delivery failed or a bank account is locked with a shortened tracking link.,High
+Skimming,Bulky or loose-fitting attachments on ATM or Gas Pump card slots.,High
+Safe, 'Hi Sarah just checking in to see if you are free for our sync tomorrow at 2 PM? Let me know if you need to reschedule. Thanks!'
